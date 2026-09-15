@@ -31,6 +31,8 @@ Community apps built for Omarchy. Keyboard-first, themed with the desktop, and m
   - [Omamail](#omamail)
 - [Photos](#photos)
   - [Omalux](#omalux)
+- [System](#system)
+  - [OmaControl](#omacontrol)
 - [Weather](#weather)
   - [Omastorm](#omastorm)
 
@@ -67,6 +69,12 @@ An Omarchy mail plugin with Gmail, HEY, and IMAP. Inbox in the desktop instead o
 ### [Omalux](https://omalux.org)
 
 A keyboard-first RAW photo editor built for Omarchy, with its own UI on darktable’s processing.
+
+## System
+
+### [OmaControl](https://github.com/Davedes83/OmaControl)
+
+A task manager built for the Omarchy top bar. Process history, control, and privacy alerts live in the desktop instead of another window.
 
 ## Weather
 
