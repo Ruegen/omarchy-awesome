@@ -5,6 +5,12 @@
 <h1 align="center">Awesome Omarchy</h1>
 
 <p align="center">
+  <a href="https://github.com/tcballard/omarchy-badges">
+    <img src="https://raw.githubusercontent.com/tcballard/omarchy-badges/85f859029e236e784e7b05ada6dbe73506d07a91/badges/v1/built-for-omarchy.svg" alt="Built for Omarchy">
+  </a>
+</p>
+
+<p align="center">
   A curated list of apps that feel at home on
   <a href="https://omarchy.org/">Omarchy</a> — the omakase Arch + Hyprland desktop by DHH.
 </p>
