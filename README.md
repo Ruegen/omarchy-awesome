@@ -29,6 +29,7 @@ Community apps built for Omarchy. Keyboard-first, themed with the desktop, and m
 
 - [Files](#files)
   - [Flea](#flea)
+  - [Omacloud](#omacloud)
   - [Omasend](#omasend)
   - [Strata](#strata)
 - [Games](#games)
@@ -49,6 +50,10 @@ Community apps built for Omarchy. Keyboard-first, themed with the desktop, and m
 ### [Flea](https://github.com/thisisgm/flea)
 
 A fast, keyboard-first file manager built for Omarchy: Quickshell on the front, Rust on the back.
+
+### [Omacloud](https://github.com/ferdousbhai/omacloud)
+
+An MIT-licensed encrypted iCloud alternative and backup tool for Omarchy on plain restic. Syncs files and dotfiles with 30-day versions, machine restore, remote MCP, a browser reader at [omacloud.computer](https://omacloud.computer), and a themed GTK4 app and bar widget.
 
 ### [Omasend](https://github.com/huacnlee/omasend)
 
