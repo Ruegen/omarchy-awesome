@@ -27,6 +27,9 @@ Community apps built for Omarchy. Keyboard-first, themed with the desktop, and m
 
 ## Contents
 
+- [AI](#ai)
+  - [For you](#for-you)
+  - [Ghost](#ghost)
 - [Files](#files)
   - [Flea](#flea)
   - [Omasend](#omasend)
@@ -43,6 +46,16 @@ Community apps built for Omarchy. Keyboard-first, themed with the desktop, and m
   - [Omastorm](#omastorm)
 
 ---
+
+## AI
+
+### [For you](https://github.com/ferdousbhai/for-you)
+
+An Apache-2.0 local AI chief of staff in the Omarchy bar across mail, chats, calendar, and GitHub. Filters noise with a 774 MiB CPU model, queues 1-click actions with undo, and wakes coding agents on real events ([ferdousbhai.com/for-you](https://ferdousbhai.com/for-you)).
+
+### [Ghost](https://github.com/ferdousbhai/ghost)
+
+An Apache-2.0 local personal AI assistant built for Omarchy with a themed GTK4 prompt bar, CLI, and Quickshell bar widget. Reads local mail, chats, calendar, notes, photos, and files using local models or your existing AI subscriptions ([ferdousbhai.com/ghost](https://ferdousbhai.com/ghost)).
 
 ## Files
 
